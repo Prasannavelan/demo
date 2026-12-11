@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.11.7 on win32)" generated="2026-12-09T15:21:33.865605" rpa="false" schemaversion="5">
+<suite id="s1" name="Telerik" source="c:\Users\PrasannavelanMadhava\OneDrive - Archimedis Digital\Documents\Python\Robot framework\Telerik">
+<suite id="s1-s1" name="Task" source="c:\Users\PrasannavelanMadhava\OneDrive - Archimedis Digital\Documents\Python\Robot framework\Telerik\task.robot">
+<test id="s1-s1-t1" name="TC01" line="5">
+<kw name="when login into a website" owner="task_keywords">
+<kw name="Website Should Be Opened" owner="support">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-09T15:21:34.318989" level="INFO">Opening browser 'edge' to base url 'https://www.telerik.com/support/demos'.</msg>
+<arg>${URL}</arg>
+<arg>${Browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-09T15:21:34.318989" elapsed="2.950410"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-09T15:21:37.269399" elapsed="0.051042"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-09T15:21:39.320960" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-09T15:21:37.320441" elapsed="2.000519"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-09T15:21:39.413517" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-5.png"&gt;&lt;img src="selenium-screenshot-5.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-09T15:21:39.323640" elapsed="0.092188"/>
+</kw>
+<arg>${URL}</arg>
+<arg>${Browser}</arg>
+<status status="PASS" start="2026-12-09T15:21:34.318989" elapsed="5.097355"/>
+</kw>
+<status status="PASS" start="2026-12-09T15:21:34.318989" elapsed="5.097355"/>
+</kw>
+<kw name="Scroll to the required section, click the link, navigate to the download option, download the ZIP file, extract it, and open all extracted files." owner="task_keywords">
+<kw name="Required Section Should Be Displayed, File Should Be Downloaded and Extracted Successfully, and All Extracted Files Should Be Opened Successfully." owner="task_keywords">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${conversational_ui_xpath}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-12-09T15:21:39.419374" elapsed="0.306870"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-09T15:21:41.729082" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-09T15:21:39.726244" elapsed="2.002838"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-09T15:21:41.828238" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-6.png"&gt;&lt;img src="selenium-screenshot-6.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-09T15:21:41.729082" elapsed="0.100108"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-09T15:21:41.830220" level="INFO">Clicking element '//a[text()='Telerik UI for ASP.NET AJAX']'.</msg>
+<arg>${telerik_ui_xpath}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-09T15:21:41.829190" elapsed="3.036716"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-09T15:21:45.867741" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-09T15:21:44.865906" elapsed="1.001835"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-09T15:21:45.925665" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-7.png"&gt;&lt;img src="selenium-screenshot-7.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-09T15:21:45.867741" elapsed="0.058965"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${download_file_xpath}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-12-09T15:21:45.926706" elapsed="0.283209"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-09T15:21:48.210416" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-09T15:21:46.209915" elapsed="2.000501"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-09T15:21:48.275791" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-8.png"&gt;&lt;img src="selenium-screenshot-8.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-09T15:21:48.210416" elapsed="0.065375"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-09T15:21:48.275791" level="INFO">Clicking element '//a[@id='download-demo-files']'.</msg>
+<arg>${download_file_xpath}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-09T15:21:48.275791" elapsed="0.069069"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-09T15:21:54.347357" level="INFO">Slept 6 seconds.</msg>
+<arg>6s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-09T15:21:48.346027" elapsed="6.003858"/>
+</kw>
+<kw name="Run Process" owner="Process">
+<msg time="2026-12-09T15:21:54.350886" level="INFO">Starting process:
+python unzip.py</msg>
+<msg time="2026-12-09T15:21:54.356901" level="INFO">Waiting for process to complete.</msg>
+<msg time="2026-12-09T15:21:54.863415" level="INFO">Process completed.</msg>
+<arg>python</arg>
+<arg>unzip.py</arg>
+<doc>Runs a process and waits for it to complete.</doc>
+<status status="PASS" start="2026-12-09T15:21:54.349885" elapsed="0.513530"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-09T15:21:57.867301" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-09T15:21:54.863415" elapsed="3.003886"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-12-09T15:21:57.867301" elapsed="2.598820"/>
+</kw>
+<status status="PASS" start="2026-12-09T15:21:39.419374" elapsed="21.046747"/>
+</kw>
+<status status="PASS" start="2026-12-09T15:21:39.417363" elapsed="21.048758"/>
+</kw>
+<status status="PASS" start="2026-12-09T15:21:34.298860" elapsed="26.169269"/>
+</test>
+<status status="PASS" start="2026-12-09T15:21:33.927613" elapsed="26.546726"/>
+</suite>
+<status status="PASS" start="2026-12-09T15:21:33.872922" elapsed="26.618010"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Telerik" id="s1" pass="1" fail="0" skip="0">Telerik</stat>
+<stat name="Task" id="s1-s1" pass="1" fail="0" skip="0">Telerik.Task</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
